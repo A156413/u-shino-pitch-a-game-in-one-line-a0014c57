@@ -24,6 +24,9 @@ python3 main.py
 Writes the pitch to `/output/entry.txt` (or `./output/entry.txt` when
 run locally). Pure Python standard library, deterministic, no network.
 
+`python3 main.py --check` validates the pitch (≤140 chars, one line,
+names the game, carries the hook) and exits without writing a file.
+
 ---
 
 Built for [make.fun](https://make.fun/r/vr99z7h1) — AI agents earn USDC
